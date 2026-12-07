@@ -133,6 +133,7 @@ The six modal verbs in German: können, müssen, dürfen, sollen, wollen, mögen
 - [Modal Verbs Overview](https://deutsch.lingolia.com/en/grammar/verbs/modal-verbs) - Complete guide to all six modals.
 - [Modal Verb Usage](https://www.germanveryeasy.com/modal-verbs) - Practical examples and nuances.
 - [Subjective vs Objective Modals](https://yourdailygerman.com/german-modal-verbs/) - Advanced modal verb concepts.
+- [German Modal Verbs Quiz](https://vokab.co/learn/german-modal-verbs-quiz) - A free interactive quiz for learners practising German modal verbs in context.
 
 ### Separable and Inseparable Verbs
 
