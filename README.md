@@ -287,6 +287,7 @@ Prepositions that take the genitive case: während, wegen, trotz, (an)statt, inn
 - [Anki](https://apps.ankiweb.net/) - Powerful SRS flashcard app with German decks.
 - [Memrise](https://www.memrise.com/) - Gamified vocabulary and grammar learning.
 - [Quizlet](https://quizlet.com/) - User-generated flashcard sets for German grammar.
+- [Beeblio](https://beebl.io/) - Reader that generates stories and articles from words you already know, with tap-for-meaning, audio, and spaced repetition for German learners.
 
 ## Communities
 
